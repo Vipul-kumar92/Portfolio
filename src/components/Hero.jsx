@@ -31,10 +31,12 @@ const Hero = () => {
               View My Work
             </button>
           </a>
+          <a href="/vipul.resume.pdf" download>
+  <button className="cursor-pointer border border-white/10 py-3 px-8 rounded-lg hover:bg-white/5 transition">
+    Download Resume
+  </button>
+</a>
 
-          <button className="cursor-pointer border border-white/10 py-3 px-8 rounded-lg hover:bg-white/5 transition">
-            Download Resume
-          </button>
         </div>
       </motion.div>
 

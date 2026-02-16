@@ -81,7 +81,7 @@ export default function About() {
                       <motion.div
                         initial={{ width: 0 }}
                         whileInView={{ width: `${skill.percent}%` }}
-                        viewport={{ once: false }}
+                        viewport={{ once:  }}
                         transition={{ duration: 1.2 }}
                         className={`h-2 rounded-full ${barColor}`}
                       />

@@ -2,7 +2,7 @@ import { Github, Instagram, Linkedin, Mail } from 'lucide-react';
 import { SiLeetcode } from "react-icons/si"; // LeetCode icon
 
 const Contact = () => (
-  <section id="contact" className="py-24 px-6 max-w-7xl mx-auto">
+  <section id="contact" className="py-24 px-6 max-w-6xl mx-auto">
     <div className="bg-white/5 border border-white/10 rounded-[2.5rem] p-8 md:p-16 text-center backdrop-blur-sm">
       <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
         Get In <span className="text-accentGreen">Touch</span>
